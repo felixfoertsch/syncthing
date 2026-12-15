@@ -17,17 +17,16 @@ diff --git a/lib/fs/filesystem_test.go b/lib/fs/filesystem_test.go
 index d8d86dfac..51995499a 100644
 --- a/lib/fs/filesystem_test.go
 +++ b/lib/fs/filesystem_test.go
-@@ -21,10 +21,8 @@ func TestIsInternal(t *testing.T) {
+@@ -21,5 +21,4 @@ func TestIsInternal(t *testing.T) {
  		internal bool
  	}{
  		{".stfolder", true},
 -		{".stignore", true},
  		{".stversions", true},
+@@ -26,3 +25,2 @@ func TestIsInternal(t *testing.T) {
  		{".stfolder/foo", true},
 -		{".stignore/foo", true},
  		{".stversions/foo", true},
- 
- 		{".stfolderfoo", false},
 @@ -34,6 +32,8 @@ func TestIsInternal(t *testing.T) {
  		{"foo.stignore", false},
  		{"foo.stversions", false},
